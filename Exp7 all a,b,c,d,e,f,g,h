@@ -1,0 +1,143 @@
+<html>
+<head>
+<script>
+function changeContent() {
+document.getElementById("heading").innerText = "Text Changed Using document 
+Object!";
+document.body.style.backgroundColor = "lightblue";
+}
+</script>
+</head>
+<body>
+<h2 id="heading">Hello, JavaScript!</h2>
+<button onclick="changeContent()">Click to Change</button>
+</body>
+</html>
+7b
+<html>
+<head>
+<script>
+function showWindowProperties() {
+alert("Window Width: " + window.innerWidth + "\nWindow Height: " + 
+window.innerHeight);
+}
+function openNewWindow() {
+window.open("https://www.google.com", "_blank", "width=500,height=500");
+}
+</script>
+</head>
+<body>
+<button onclick="showWindowProperties()">Show Window Size</button>
+<button onclick="openNewWindow()">Open Google</button>
+</body>
+</html>
+7c
+<html>
+<head>
+<script>
+function manipulateArray() {
+let fruits = ["Apple", "Banana", "Mango"];
+fruits.push("Orange"); 
+document.getElementById("output").innerText = "Fruits: " + fruits.join(", ");
+}
+</script>
+</head>
+<body>
+<button onclick="manipulateArray()">Show Array Operations</button>
+<p id="output"></p>
+</body>
+</html>
+7d
+<html>
+<head>
+<title>Math Object Example</title>
+<script>
+function showMathOperations() {
+let num = 25;
+let sqrt = Math.sqrt(num);
+let rand = Math.random() * 100;
+document.getElementById("output").innerText = `Square Root of 25: ${sqrt}, 
+Random Number: ${rand.toFixed(2)}`;
+}
+</script>
+</head>
+<body>
+<button onclick="showMathOperations()">Show Math Operations</button>
+<p id="output"></p>
+</body>
+</html>
+7e
+<html>
+<head>
+<script>
+function manipulateString() {
+let str = " Hello JavaScript ";
+let trimmed = str.trim();
+let upper = str.toUpperCase();
+document.getElementById("output").innerText = `Trimmed: ${trimmed}, Uppercase: 
+${upper}`;
+}
+</script>
+</head>
+<body>
+<button onclick="manipulateString()">Show String Operations</button>
+<p id="output"></p>
+</body>
+</html>
+7f
+<html>
+<head>
+<title>RegExp Object Example</title>
+<script>
+function validateEmail() {
+let email = document.getElementById("email").value;
+let regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+let result = regex.test(email) ? "Valid Email" : "Invalid Email";
+document.getElementById("output").innerText = result;
+}
+</script>
+</head>
+<body>
+<input type="text" id="email" placeholder="Enter email">
+<button onclick="validateEmail()">Validate</button>
+<p id="output"></p>
+</body>
+</html>
+7g
+<html>
+<head>
+<title>Date Object Example</title>
+<script>
+function showDateTime() {
+let now = new Date();
+document.getElementById("output").innerText = "Current Date and Time: " + now;
+}
+</script>
+</head>
+<body>
+<button onclick="showDateTime()">Show Date & Time</button>
+<p id="output"></p>
+</body>
+</html>
+7h
+<html>
+<head>
+ <script>
+ function Person(name, age) {
+ this.name = name;
+ this.age = age;
+ this.getDetails = function() {
+ return `Name: ${this.name}, Age: ${this.age}`;
+ };
+ }
+ function showPersonDetails() {
+ let person = new Person("Alice", 25);
+ document.getElementById("output").innerText = person.getDetails();
+ }
+ </script>
+</head>
+<body>
+ <button onclick="showPersonDetails()">Show Person Details</button>
+ <p id="output"></p>
+</body>
+</html>
